@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 40" fill="none" role="img" aria-label="EShopping logo">
+  <!-- Icon mark -->
+  <rect width="40" height="40" rx="10" fill="#2563EB"/>
+  <!-- E bars (white on blue) -->
+  <rect x="10" y="10" width="18" height="4" rx="1.5" fill="white"/>
+  <rect x="10" y="18" width="14" height="4" rx="1.5" fill="white"/>
+  <rect x="10" y="26" width="18" height="4" rx="1.5" fill="white"/>
+  <rect x="10" y="10" width="4" height="20" rx="1.5" fill="white"/>
+
+  <!-- Wordmark: "E" in accent, "Shopping" in dark -->
+  <text
+    x="52"
+    y="26"
+    font-family="Inter, system-ui, -apple-system, sans-serif"
+    font-size="18"
+    font-weight="600"
+    letter-spacing="0.4"
+    fill="#2563EB"
+  >E</text>
+  <text
+    x="65"
+    y="26"
+    font-family="Inter, system-ui, -apple-system, sans-serif"
+    font-size="18"
+    font-weight="600"
+    letter-spacing="0.4"
+    fill="#0B1324"
+  >Shopping</text>
+</svg>

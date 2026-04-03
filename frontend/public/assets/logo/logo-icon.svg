@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" role="img" aria-label="EShopping icon">
+  <!-- Rounded square container -->
+  <rect width="40" height="40" rx="10" fill="#2563EB"/>
+  <!-- Engineered E mark: 3 horizontal bars with a subtle cut gap -->
+  <!-- Top bar -->
+  <rect x="10" y="10" width="18" height="4" rx="1.5" fill="white"/>
+  <!-- Middle bar (shorter — creates the E gap feel) -->
+  <rect x="10" y="18" width="14" height="4" rx="1.5" fill="white"/>
+  <!-- Bottom bar -->
+  <rect x="10" y="26" width="18" height="4" rx="1.5" fill="white"/>
+  <!-- Vertical spine -->
+  <rect x="10" y="10" width="4" height="20" rx="1.5" fill="white"/>
+</svg>
